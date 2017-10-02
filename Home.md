@@ -116,108 +116,115 @@
 | sentry_unavailable.res | Sentry Gun - Not Available |
 | tele_entrance_active.res | Teleporter Entrance - Active |
 | tele_entrance_already_built.res | Teleporter Entrance - Already Built |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-
-* tele_entrance_cant_afford.res	Build Menu - Teleporter Entrance - Not Enough Metal
-* tele_entrance_unavailable.res	Build Menu - Teleporter Entrance - Not Available
-* tele_exit_active.res	Build Menu - Teleporter Exit - Active
-* tele_exit_already_built.res	Build Menu - Teleporter Exit - Already Built
-* tele_exit_cant_afford.res	Build Menu - Teleporter Exit - Not Enough Metal
-* tele_exit_unavailable.res	Build Menu - Teleporter Exit - Not Available
-* tele_selectable.res	Build Menu - Teleporter Selectable
-* hudmenueurekaeffect.res	Eureka Effect Menu - Main File - Defines Layout and Style – Loads all other files
-* base_active_teleport_target.res	Eureka Effect Menu - Base File - Active
-* base_unavailable_teleport_target.res	Eureka Effect Menu - Base File – Unavailable Teleport Target
-* eureka_target_home_avail.res	Eureka Effect Menu - Spawn/Home - Active
-* eureka_target_home_unavail.res	Eureka Effect Menu - Spawn/Home - Unavailable
-* eureka_target_tele_exit_avail.res	Eureka Effect Menu - Teleporter Exit - Active
-* eureka_target_tele_exit_unavail.res	Eureka Effect Menu - Teleporter Exit - Unavailable
+| tele_entrance_cant_afford.res | Teleporter Entrance - Not Enough Metal |
+| tele_entrance_unavailable.res | Teleporter Entrance - Not Available |
+| tele_exit_active.res | Teleporter Exit - Active |
+| tele_exit_already_built.res | Teleporter Exit - Already Built |
+| tele_exit_cant_afford.res | Teleporter Exit - Not Enough Metal |
+| tele_exit_unavailable.res | Teleporter Exit - Not Available |
+| tele_selectable.res | Teleporter Selectable |
+| hudmenueurekaeffect.res | Main File - Defines Layout and Style – Loads all other files |
+| base_active_teleport_target.res | Base File - Active |
+| base_unavailable_teleport_target.res | Base File – Unavailable Teleport Target |
+| eureka_target_home_avail.res | Spawn/Home - Active |
+| eureka_target_home_unavail.res | Spawn/Home - Unavailable |
+| eureka_target_tele_exit_avail.res | Teleporter Exit - Active |
+| eureka_target_tele_exit_unavail.res | Teleporter Exit - Unavailable |
  
-Destroy Menu
-Resource\ui\destroy_menu
-* hudmenuengydestroy.res	Destroy Menu - Main File - Defines Layout and Style – Loads all other files
-* base_active.res	Destroy Menu - Base File - Built
-* base_inactive.res	Destroy Menu - Base File - Not Built
-* dispenser_active.res	Destroy Menu - Dispenser - Built
-* dispenser_inactive.res	Destroy Menu - Dispenser - Not Built
-* sentry_active.res	Destroy Menu - Sentry Gun - Built
-* sentry_inactive.res	Destroy Menu - Sentry Gun - Not Built
-* tele_entrance_active.res	Destroy Menu - Teleporter Entrance - Built
-* tele_entrance_inactive.res	Destroy Menu - Teleporter Entrance - Not Built
-* tele_exit_active.res	Destroy Menu - Teleporter Exit - Built
-* tele_exit_inactive.res	Destroy Menu - Teleporter Exit - Not Built
+## Destroy Menu
+### Resource\ui\destroy_menu
+| File| Description |
+| --- | --- |
+| hudmenuengydestroy.res | Main File - Defines Layout and Style – Loads all other files |
+| base_active.res | Base File - Built |
+| base_inactive.res | Base File - Not Built |
+| dispenser_active.res | Dispenser - Built |
+| dispenser_inactive.res | Dispenser - Not Built |
+| sentry_active.res | Sentry Gun - Built |
+| sentry_inactive.res | Sentry Gun - Not Built |
+| tele_entrance_active.res | Teleporter Entrance - Built |
+| tele_entrance_inactive.res | Teleporter Entrance - Not Built |
+| tele_exit_active.res | Teleporter Exit - Built |
+| tele_exit_inactive.res | Teleporter Exit - Not Built |
 
-Disguise Menu
-Resource\ui\disguise_menu
-* hudmenuspydisguise.res	Spy Disguise Main – Main Page layout and style
-* demoman_blue.res	Class Image/Text - BLU Demoman
-* demoman_red.res	Class Image/Text - RED Demoman
-* engineer_blue.res	Class Image/Text - BLU Engineer
-* engineer_red.res	Class Image/Text - RED Engineer
-* heavy_blue.res	Class Image/Text - BLU Heavy
-* heavy_red.res	Class Image/Text - RED Heavy
-* medic_blue.res	Class Image/Text - BLU Medic
-* medic_red.res	Class Image/Text - RED Medic
-* pyro_blue.res	Class Image/Text - BLU Pyro
-* pyro_red.res	Class Image/Text - RED Pyro
-* scout_blue.res	Class Image/Text - BLU Scout
-* scout_red.res	Class Image/Text - RED Scout
-* sniper_blue.res	Class Image/Text - BLU Sniper
-* sniper_red.res	Class Image/Text - RED Sniper
-* soldier_blue.res	Class Image/Text - BLU Soldier
-* soldier_red.res	Class Image/Text - RED Soldier
-* spy_blue.res	Class Image/Text - BLU Spy
-* spy_red.res	Class Image/Text - RED Spy
+## Disguise Menu
+### Resource\ui\disguise_menu
+| File| Description |
+| --- | --- |
+| hudmenuspydisguise.res | Main Page layout and style |
+| demoman_blue.res | BLU Demoman Class Image/Text |
+| demoman_red.res | RED Demoman Class Image/Text |
+| engineer_blue.res | BLU Engineer Class Image/Text |
+| engineer_red.res | RED Engineer Class Image/Text |
+| heavy_blue.res | BLU Heavy Class Image/Text |
+| heavy_red.res | RED Heavy Class Image/Text |
+| medic_blue.res | BLU Medic Class Image/Text |
+| medic_red.res | RED Medic Class Image/Text |
+| pyro_blue.res | BLU Pyro Class Image/Text |
+| pyro_red.res | RED Pyro Class Image/Text  |
+| scout_blue.res | BLU Scout Class Image/Text  |
+| scout_red.res | RED Scout Class Image/Text |
+| sniper_blue.res | BLU Sniper Class Image/Text |
+| sniper_red.res | RED Sniper Class Image/Text |
+| soldier_blue.res | BLU Soldier Class Image/Tex |
+| soldier_red.res | RED Soldier Class Image/Text |
+| spy_blue.res | BLU Spy Class Image/Text |
+| spy_red.res | RED Spy Class Image/Text |
  
-Menu Resource Files
-Resource
-* gamemenu.res	Main Menu - Button Properties (Label, Tooltip text, Image etc.)
+## Menu Resource Files
+### Resource
+| File| Description |
+| --- | --- |
+| gamemenu.res | Main Menu - Button Properties (Label, Tooltip text, Image etc.) |
+### Resource\UI
+| File| Description |
+| --- | --- |
+| mainmenuoverride.res | Main Menu Content |
+| mainmenuplaylistentry.res | Main Menu - Dropdown list when you click ‘Find Game’ |
+| streamlistpanel.res | Main Menu - List of Twitch Streams |
+| streampanel.res | Main Menu - |
+| tfadvancedoptionsdialog.res | Main Menu - TF2 Advanced Options Panel |
+| lobbycontainerframe.res | Lobby Container - General Content |
+| lobbycontainerframe _casual.res | Lobby Container - Casual |
+| lobbycontainerframe _mvm.res | Lobby Container - Mann vs. Machine |
+| lobbycontainerframe _comp.res | Lobby Container - Competitive |
+| lobbypanel.res | Lobby Content – General Content |
+| lobbypanel _casual.res | Lobby Content – Casual |
+| lobbypanel _mvm.res | Lobby Content – Mann vs. Machine |
+| lobbypanel _comp.res | Lobby Content – Competitive |
+| charinfoarmorysubpanel.res | Loadout Menu - Mann Co. Item Catalog Page |
+| charinfoloadoutsubpanel.res | Loadout Menu - Main Page Content |
+| charinfopanel.res | Loadout Menu - Loadout/Stats Frame |
+| classloadoutpanel.res | Loadout Menu - Class Loadout Page |
+| craftingpanel.res | Loadout Menu - Crafting Page |
+| itemoptionspanel.res | Loadout Menu - |
+| itemselectionpanel.res | Loadout Menu - Item Selection Page to craft or equip |
+| loadoutpresetpanel.res | Loadout Menu - A, B, C and D buttons on the Loadout page |
+| statsummary.res | Stats Summary - Loading Screen |
+| statsummary_embedded.res | Stats Summary - Main Menu > Loadout/Stats |
+| quickplaybusydialog.res | Quickplay - Searching for Servers panel |
+| quickplaydialog.res | Quickplay - Main Page |
+	
+### Resource\ui\econ
+| File| Description |
+| --- | --- |
+| backpackpanel.res | Backpack Page Content |
+| confirmdialogopt.res |  |
+| inspectpanel.res |  |
+| itemmodelpanel.res | Item Box – the item slot in your loadout and backpack |
+| itempickuppanel.res | View New Items Panel |
+| notificationspresentpanel.res | You have Notifications - box that appears (not ingame) telling you have a notification on main menu |
+| notificationtoastcontainer.res | Main Menu Notification Container |
+| notificationtoastcontrol.res | Main Menu Notification Content |
+| tradingpanel.res | Trade Panel |
+| tradingstartdialog.res | Start a Trade Panel (from the ‘Items’ page) |
 
-Resource\UI
-* mainmenuoverride.res	Main Menu – Main Page Content
-* mainmenuplaylistentry.res	Main Menu - Dropdown list when you click ‘Find Game’
-* streamlistpanel.res	Main Menu - List of Twitch Streams
-* streampanel.res	Main Menu -
-* tfadvancedoptionsdialog.res	Main Menu - TF2 Advanced Options Panel
-* lobbycontainerframe.res	Lobby Container - General Content
-* lobbycontainerframe _casual.res	Lobby Container - Casual
-* lobbycontainerframe _mvm.res	Lobby Container - Mann vs. Machine
-* lobbycontainerframe _comp.res	Lobby Container - Competitive
-* lobbypanel.res	Lobby Content – General Content
-* lobbypanel _casual.res	Lobby Content – Casual
-* lobbypanel _mvm.res	Lobby Content – Mann vs. Machine
-* lobbypanel _comp.res	Lobby Content – Competitive
-* charinfoarmorysubpanel.res	Loadout Menu - Mann Co. Item Catalog Page
-* charinfoloadoutsubpanel.res	Loadout Menu - Main Page Content
-* charinfopanel.res	Loadout Menu - Loadout/Stats Frame
-* classloadoutpanel.res	Loadout Menu - Class Loadout Page
-* craftingpanel.res	Loadout Menu - Crafting Page
-* itemoptionspanel.res	Loadout Menu - 
-* itemselectionpanel.res	Loadout Menu - Item Selection Page to craft or equip
-* loadoutpresetpanel.res	Loadout Menu - A, B, C and D buttons on the Loadout page
-* statsummary.res	Stats Summary - Loading Screen
-* statsummary_embedded.res	Stats Summary - Main Menu > Loadout/Stats
-* quickplaybusydialog.res	Quickplay - Searching for Servers panel
-* quickplaydialog.res	Quickplay - Main Page
-
-Resource\ui\econ
-* backpackpanel.res	Backpack Page Content
-* confirmdialogopt.res	
-* inspectpanel.res	
-* itemmodelpanel.res	Item Box – the item slot in your loadout and backpack
-* itempickuppanel.res	View New Items Panel
-* notificationspresentpanel.res	You have Notifications - box that appears (not ingame) telling you have a notification on main menu
-* notificationtoastcontainer.res	Main Menu Notification Container
-* notificationtoastcontrol.res	Main Menu Notification Content
-* tradingpanel.res	Trade Panel
-* tradingstartdialog.res	Start a Trade Panel (from the ‘Items’ page)
-* Resource\ui\econ\store\v2
-* storehome_base.res	Mann Co Store - Main Content
-* storehome_premium.res	Mann Co Store - ‘Premium’ Content
-* storepage.res	Mann Co Store - Main Layout
-* storepanel.res	Mann Co Store - Main Container
-* storepreviewitempanel.res	Mann Co Store - Item Preview
-* storeviewcartpanel.res	Mann Co Store - View Cart
+### Resource\ui\econ\store\v2
+| File| Description |
+| --- | --- |
+| storehome_base.res | Mann Co Store - Main Content |
+| storehome_premium.res | Mann Co Store - ‘Premium’ Content |
+| storepage.res | Mann Co Store - Main Layout |
+| storepanel.res | Mann Co Store - Main Container |
+| storepreviewitempanel.res | Mann Co Store - Item Preview |
+| storeviewcartpanel.res | Mann Co Store - View Cart |
