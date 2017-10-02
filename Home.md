@@ -99,32 +99,28 @@
 | File| Description |
 | --- | --- |
 | hudmenuengybuild.res | Main File - Defines Layout and Style – Loads all other files |
+| base_active.res | Base File - Active |
+| base_already_built.res | Base File – Already Built |
+| base_cant_afford.res | Base File - Not Enough Metal |
+| base_selectable.res | Base File - Buildable |
+| base_unavailable.res | Base File – Not Available |
+| dispenser_active.res | Dispenser - Active |
+| dispenser_already_built.res | Dispenser – Already Built |
+| dispenser_cant_afford.res | Dispenser – Not Enough Metal |
+| dispenser_selectable.res | Dispenser - Buildable |
+| dispenser_unavailable.res | Dispenser - Not Available |
+| sentry_active.res | Sentry Gun - Active |
+| sentry_already_built.res | Sentry Gun – Already Built |
+| sentry_cant_afford.res | Sentry Gun – Not Enough Metal |
+| sentry_selectable.res | Sentry Gun - Buildable |
+| sentry_unavailable.res | Sentry Gun - Not Available |
+| tele_entrance_active.res | Teleporter Entrance - Active |
+| tele_entrance_already_built.res | Teleporter Entrance - Already Built |
 |  |  |
 |  |  |
 |  |  |
 |  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-* base_active.res	Build Menu - Base File - Active
-* base_already_built.res	Build Menu - Base File – Already Built
-* base_cant_afford.res	Build Menu - Base File - Not Enough Metal
-* base_selectable.res	Build Menu - Base File - Buildable
-* base_unavailable.res	Build Menu - Base File – Not Available
-* dispenser_active.res	Build Menu - Dispenser - Active
-* dispenser_already_built.res	Build Menu - Dispenser – Already Built
-* dispenser_cant_afford.res	Build Menu - Dispenser – Not Enough Metal
-* dispenser_selectable.res	Build Menu - Dispenser - Buildable
-* dispenser_unavailable.res	Build Menu - Dispenser - Not Available
-* sentry_active.res	Build Menu - Sentry Gun - Active
-* sentry_already_built.res	Build Menu - Sentry Gun – Already Built
-* sentry_cant_afford.res	Build Menu - Sentry Gun – Not Enough Metal
-* sentry_selectable.res	Build Menu - Sentry Gun - Buildable
-* sentry_unavailable.res	Build Menu - Sentry Gun - Not Available
-* tele_entrance_active.res	Build Menu - Teleporter Entrance - Active
-* tele_entrance_already_built.res	Build Menu - Teleporter Entrance - Already Built
+
 * tele_entrance_cant_afford.res	Build Menu - Teleporter Entrance - Not Enough Metal
 * tele_entrance_unavailable.res	Build Menu - Teleporter Entrance - Not Available
 * tele_exit_active.res	Build Menu - Teleporter Exit - Active
@@ -179,7 +175,8 @@ Resource\ui\disguise_menu
 Menu Resource Files
 Resource
 * gamemenu.res	Main Menu - Button Properties (Label, Tooltip text, Image etc.)
-* Resource\UI
+
+Resource\UI
 * mainmenuoverride.res	Main Menu – Main Page Content
 * mainmenuplaylistentry.res	Main Menu - Dropdown list when you click ‘Find Game’
 * streamlistpanel.res	Main Menu - List of Twitch Streams
@@ -205,7 +202,8 @@ Resource
 * statsummary_embedded.res	Stats Summary - Main Menu > Loadout/Stats
 * quickplaybusydialog.res	Quickplay - Searching for Servers panel
 * quickplaydialog.res	Quickplay - Main Page
-* Resource\ui\econ
+
+Resource\ui\econ
 * backpackpanel.res	Backpack Page Content
 * confirmdialogopt.res	
 * inspectpanel.res	
