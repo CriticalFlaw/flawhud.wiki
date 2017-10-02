@@ -1,105 +1,113 @@
 ## In-Game Resource Files
 ### Resource\ui	
-| Command | Description |
+| File| Description |
 | --- | --- |
 | controlpointcountdown.res | Gamemode: Control Point - Countdown at the beginning of the round |
 | controlpointicon.res | Gamemode: Control Point - Timer and Status |
-| controlpointprogressbar.res | |
-| controlpointprogressbar.res | |
-
-* controlpointprogressbar.res	Gamemode: Control Point - “Teardrop” panel when you’re capturing a control point
-* objectivestatusescort.res	Gamemode: Payload - Cart Tracker and Status
-* objectivestatusmultipleescort.res	Gamemode: Payload Race - Cart Tracker and Status
-* hudobjectivekothtimepanel.res	Gamemode: King of the Hill - Round Timer
-* hudobjectivetimepanel.res	Gamemode: Round Timer for various game modes
-* hudplayerhealth.res	Player Health and Active Effect (Bleeding, Marked etc.)
-* hudammoweapons.res	Clip and Reserve Ammo
-* hudmediccharge.res	Ubercharge Meter/Percentage
-* hudaccountpanel.res	Engineer’s Metal Counter
-* huddamageaccount.res	Damage Numbers
-* huditemeffectmeter_killstreak.res	Killstreak Counter
-* hudplayerclass.res	Player Class Model
-* scoreboard.res	Scoreboard
-* disguisestatuspanel.res	Spy Disguise Panel - Name, health and weapon of your current disguise
-* votehud.res	Call a Vote Panel
-* waitingforplayerspanel.res	Waiting for Player
-* winpanel.res	End of the Round Panel – MVP, Score and Highest Killstreak
-* hudmenutauntselection.res	Select a Taunt Menu
-* itemquickswitch.res	Item Quickswitch Menu
-* hudinspectpanel.res	Inspect Panel - Items equipped on the player you are inspecting
-* spectator.res	Spectator – Waiting to Respawn View
-* targetid.res	Target ID - Name and Health when you’re looking at someone
-* spectatorguihealth.res	Target ID - Health Box
-* freezepanelcallout.res	Freezecam – Main Panel
-* freezepanelkillerhealth.res	Freezecam - Health of your killer
-* hud_obj_dispenser.res	Buildings Built - Dispenser
-* hud_obj_sapper.res	Buildings Built - Sapper – Spy Only
-* hud_obj_sentrygun.res	Buildings Built - Sentry Gun
-* hud_obj_sentrygun_disp.res	Buildings Built - Mini Sentry
-* hud_obj_tele.res	Buildings Built - Teleporter
-* hud_obj_tele_entrance.res	Buildings Built - Teleporter Entrance
-* hud_obj_tele_exit.res	Buildings Built - Teleporter Exit
-* textwindow.res	Message of the Day - when you enter the server
-* mapinfomenu.res	Map Info Panel - when you enter the server
-* teammenu.res	Team Select - when you enter the server
-* classselection.res	Class Select Menu - when you enter the server
-* hudbowcharge.res	Weapon Meter - Huntsman
-* huddemomancharge.res	Weapon Meter - Charge Meter that is loaded into huddemomanpipes.res
-* huddemomanpipes.res	Weapon Meter - Demoman Sticky Launchers and Shields
-* huditemeffectmeter.res	Weapon Meter - Sandman, Wrap Assassin, Buff Banner, Concheror, Battalion’s Backup, Phlogistinator, Sandvich, Buffalo Steak Sandvich, Invis-watch, Dead Ringer
-* huditemeffectmeter_cleaver.res	Weapon Meter - Flying Guillotine
-* huditemeffectmeter_demoman.res	Weapon Meter - Eyelander Head Count
-* huditemeffectmeter_engineer.res	Weapon Meter – Frontier Justice & Manmelter Crit Counter
-* huditemeffectmeter_heavy.res	Weapon Meter - 
-* huditemeffectmeter_kartcharge.res	Weapon Meter -
-* huditemeffectmeter_particlecannon.res	Weapon Meter - Cow Mangler
-* huditemeffectmeter_pomson.res	Weapon Meter – Pomson 6000
-* huditemeffectmeter_raygun.res	Weapon Meter - Righteous Bison
-* huditemeffectmeter_sapper.res	Weapon Meter - 
-* huditemeffectmeter_scout.res	Weapon Meter - Bonk! Atomic Punch, Crit-a-Cola, Mad Milk
-* huditemeffectmeter_sniper.res	Weapon Meter - Bazaar Bargain Head Counter
-* huditemeffectmeter_sniperfocus.res	Weapon Meter - Hitman's Heatmaker
-* huditemeffectmeter_sodapopper.res	Weapon Meter - Soda Popper, Baby Face's Blaster
-* huditemeffectmeter_spy.res	Weapon Meter - Diamondback Crit Counter
-* huditemeffectmeter_spyknife.res	Weapon Meter - Spycicle
-* hudstopwatch.res	Tournament Mode - Stopwatch and Time to Beat
-* hudtournament.res	Tournament Mode - Pre-Game teams’ status
-* hudtournamentsetup.res	Tournament Mode - Set team name and status panel
-* spectatortournament.res	Tournament Mode - Spectator HUD - Waiting to Respawn stuff
-* spectatortournamentguihealth.res	Tournament Mode - Target ID Health Box
-* enemycountpanel.res	Mann vs. Machine - Wave Information - what robots will be attacking.
-* hudmannvsmachinestatus.res	Mann vs Machine - Wave Info, Boss Health, etc.
-* flagstatus.res	Mann vs Machine/CTF - Intelligence Pointer
-* hudobjectiveflagpanel.res	Mann vs Machine/CTF - Flag/Intelligence Panel
-* huditemeffectmeter_powerupbottle.res	Mann vs Machine - Canteen Counter
-* hudpvewinpanel.res	Mann vs Machine - 
-* hudupgradepanel.res	Mann vs Machine - 
-* mvmcreditspendpanel.res	Mann vs Machine - 
-* mvmcreditsubpanel.res	Mann vs Machine - 
-* mvminworldcurrency.res	Mann vs Machine - 
-* mvmscoreboard.res	Mann vs Machine - Scoreboard
-* mvmscoreboardenemyinfo.res	Mann vs Machine – Wave Information on Scoreboard
-* mvmstatentry.res	Mann vs Machine - 
-* mvmvictorysplash.res	Mann vs Machine - Victory Panel
-* mvmwavelosspanel.res	Mann vs Machine - Wave Lost Panel
-* revivedialog.res	Mann vs Machine - Being Revived Panel
-* tankprogressbar.res	Mann vs Machine - 
-* tankstatuspanel.res	Mann vs Machine - 
-* upgradebuypanel.res	Mann vs Machine - Upgrade Station
-* wavecompletesummarypanel.res	Mann vs Machine - Wave Complete Panel
-* wavestatuspanel.res	Mann vs Machine - Wave Status
-* hudcurrencyaccount.res
-* hudhealthaccount.res
-* healthiconpanel.res
-* hudobjectivestatus.res
-* hudpowerupeffectmeter.res
-* hudroundcounter.res
-* hudmatchstatus.res
-* hudmatchsummary.res
+| controlpointprogressbar.res | Gamemode: Control Point - “Teardrop” panel when you’re capturing a control point |
+| objectivestatusescort.res | Gamemode: Payload - Cart Tracker and Status |
+| objectivestatusmultipleescort.res | Gamemode: Payload Race - Cart Tracker and Status |
+| hudobjectivekothtimepanel.res | Gamemode: King of the Hill - Round Timer |
+| hudobjectivetimepanel.res | Gamemode: Round Timer for various game modes |
+| hudplayerhealth.res | Player Health and Active Effect (Bleeding, Marked etc.) |
+| hudammoweapons.res | Clip and Reserve Ammo |
+| hudmediccharge.res | Ubercharge Meter/Percentage |
+| hudaccountpanel.res | Engineer’s Metal Counter |
+| huddamageaccount.res | Damage Numbers |
+| huditemeffectmeter_killstreak.res | Killstreak Counter |
+| hudplayerclass.res | Player Class Model |
+| scoreboard.res | Scoreboard |
+| disguisestatuspanel.res | Spy Disguise Panel - Name, health and weapon of your current disguise |
+| votehud.res | Call a Vote Panel |
+| waitingforplayerspanel.res | Waiting for Player |
+| winpanel.res | End of the Round Panel – MVP, Score and Highest Killstreak |
+| hudmenutauntselection.res | Select a Taunt Menu |
+| itemquickswitch.res | Item Quickswitch Menu |
+| hudinspectpanel.res | Inspect Panel - Items equipped on the player you are inspecting |
+| spectator.res | Spectator – Waiting to Respawn View |
+| targetid.res | Target ID - Name and Health when you’re looking at someone |
+| spectatorguihealth.res | Target ID - Health Box |
+| freezepanelcallout.res | Freezecam – Main Panel |
+| freezepanelkillerhealth.res | Freezecam - Health of your killer |	
+| hud_obj_dispenser.res | Buildings Built - Dispenser |	
+| hud_obj_sapper.res | Buildings Built - Sapper – Spy Only |	
+| hud_obj_sentrygun.res | Buildings Built - Sentry Gun |	
+| hud_obj_sentrygun_disp.res | Buildings Built - Mini Sentry |	
+| hud_obj_tele.res | Buildings Built - Teleporter |	
+| hud_obj_tele_entrance.res | Buildings Built - Teleporter Entrance |	
+| hud_obj_tele_exit.res | Buildings Built - Teleporter Exit |	
+| textwindow.res | Message of the Day - when you enter the server |	
+| mapinfomenu.res | Map Info Panel - when you enter the server |	
+| teammenu.res | Team Select - when you enter the server |	
+| classselection.res | Class Select Menu - when you enter the server |	
+| hudbowcharge.res | Weapon Meter - Huntsman |	
+| huddemomancharge.res | Weapon Meter - Charge Meter that is loaded into huddemomanpipes.res |	
+| huddemomanpipes.res | Weapon Meter - Demoman Sticky Launchers and Shields |	
+| huditemeffectmeter.res | Weapon Meter - Sandman, Wrap Assassin, Buff Banner, Concheror, Battalion’s Backup, Phlogistinator, Sandvich, Buffalo Steak Sandvich, Invis-watch, Dead Ringer |	
+| huditemeffectmeter_cleaver.res | Weapon Meter - Flying Guillotine |	
+| huditemeffectmeter_demoman.res | Weapon Meter - Eyelander Head Count |	
+| huditemeffectmeter_engineer.res | Weapon Meter – Frontier Justice & Manmelter Crit Counter |	
+| huditemeffectmeter_heavy.res | Weapon Meter - |	
+| huditemeffectmeter_kartcharge.res | Weapon Meter - |	
+| huditemeffectmeter_particlecannon.res | Weapon Meter - Cow Mangler |	
+| huditemeffectmeter_pomson.res | Weapon Meter – Pomson 6000 |	
+| huditemeffectmeter_raygun.res | Weapon Meter - Righteous Bison |	
+| huditemeffectmeter_sapper.res | Weapon Meter - |	
+| huditemeffectmeter_scout.res | Weapon Meter - Bonk! Atomic Punch, Crit-a-Cola, Mad Milk |	
+| huditemeffectmeter_sniper.res | Weapon Meter - Bazaar Bargain Head Counter |	
+| huditemeffectmeter_sniperfocus.res | Weapon Meter - Hitman's Heatmaker |	
+| huditemeffectmeter_sodapopper.res | Weapon Meter - Soda Popper, Baby Face's Blaster |
+| huditemeffectmeter_spy.res | Weapon Meter - Diamondback Crit Counter |
+| huditemeffectmeter_spyknife.res | Weapon Meter - Spycicle |
+| hudstopwatch.res | Tournament Mode - Stopwatch and Time to Beat |
+| hudtournament.res | Tournament Mode - Pre-Game teams’ status |
+| hudtournamentsetup.res | Tournament Mode - Set team name and status panel |
+| spectatortournament.res | Tournament Mode - Spectator HUD - Waiting to Respawn stuff |
+| spectatortournamentguihealth.res | Tournament Mode - Target ID Health Box |
+| enemycountpanel.res | Mann vs. Machine - Wave Information - what robots will be attacking |
+| hudmannvsmachinestatus.res | Mann vs Machine - Wave Info, Boss Health, etc. |
+| flagstatus.res | Mann vs Machine/CTF - Intelligence Pointer |
+| hudobjectiveflagpanel.res | Mann vs Machine/CTF - Flag/Intelligence Panel |
+| huditemeffectmeter_powerupbottle.res | Mann vs Machine - Canteen Counter |
+| hudpvewinpanel.res | Mann vs Machine - |
+| hudupgradepanel.res | Mann vs Machine - |
+| mvmcreditspendpanel.res | Mann vs Machine - |
+| mvmcreditsubpanel.res | Mann vs Machine - |
+| mvminworldcurrency.res | Mann vs Machine - |
+| mvmscoreboard.res | Mann vs Machine - Scoreboard |
+| mvmscoreboardenemyinfo.res | Mann vs Machine – Wave Information on Scoreboard |
+| mvmstatentry.res | Mann vs Machine -  |
+| mvmvictorysplash.res | Mann vs Machine - Victory Panel |
+| mvmwavelosspanel.res | Mann vs Machine - Wave Lost Panel |
+| revivedialog.res | Mann vs Machine - Being Revived Panel |
+| tankprogressbar.res | Mann vs Machine - |
+| tankstatuspanel.res | Mann vs Machine - |
+| upgradebuypanel.res | Mann vs Machine - Upgrade Station |
+| wavecompletesummarypanel.res | Mann vs Machine - Wave Complete Panel |
+| wavestatuspanel.res | Mann vs Machine - Wave Status |
+| hudcurrencyaccount.res |  |
+| hudhealthaccount.res |  |
+| healthiconpanel.res |  |
+| hudobjectivestatus.res |  |
+| hudpowerupeffectmeter.res |  |
+| hudroundcounter.res |  |
+| hudmatchstatus.res |  |
+| hudmatchsummary.res |  |
  
-Build Menu
-Resource\ui\build_menu
-* hudmenuengybuild.res	Build Menu - Main File - Defines Layout and Style – Loads all other files
+## Build Menu
+### Resource\ui\build_menu
+| File| Description |
+| --- | --- |
+| hudmenuengybuild.res | Main File - Defines Layout and Style – Loads all other files |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 * base_active.res	Build Menu - Base File - Active
 * base_already_built.res	Build Menu - Base File – Already Built
 * base_cant_afford.res	Build Menu - Base File - Not Enough Metal
