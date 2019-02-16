@@ -5,6 +5,7 @@
 * Added the Show Stock Weapons button to the Backpack page
 * Added the old Health Cross (disabled by default)
 * Fixed icons not displaying in Linux and MacOS
+* Fixed 2D player model not being positioned properly in minmode
 * Fixed the Baby Face Blaster and Soda Popper meters not displaying
 * Fixed the Stamp Donation Panel not being displayed correctly
 * Miscellaneous changes
