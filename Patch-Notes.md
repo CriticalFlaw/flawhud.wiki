@@ -4,7 +4,7 @@
 * Added player stats to the loading screen
 * Added the Show Stock Weapons button to the Backpack page
 * Added the old Health Cross (disabled by default)
-* Increased the size of the item effect meters and added labels
+* Changed the size of item effect meters, added labels
 * Fixed icons not displaying in Linux and MacOS
 * Fixed 2D player model not being positioned properly in minmode
 * Fixed the Baby Face Blaster and Soda Popper meters not displaying
