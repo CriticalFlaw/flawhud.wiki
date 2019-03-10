@@ -1,10 +1,9 @@
 **Version:** _Whenever Heavy Update Is Out_
-- Implemented clovervidia's competitive closed captions.
 - Updated the Matchmaking Panel.
+- Implemented clovervidia's competitive closed captions.
 - Fixed a button overlap when using name tags or paint kits.
+- Fixed the sentry alert not displaying correctly when active.
 - Various backend changes and improvements.
-- Fixed the sentry alert not displaying correctly when active
-- Updated the backend for the class selection screen
 - Implemented Clovervidia's closed captions
 - Updated the README, added a credits section.
 
