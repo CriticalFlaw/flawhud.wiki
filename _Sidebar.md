@@ -1,6 +1,5 @@
 ##### FlawHUD wiki
 * [Home](https://github.com/CriticalFlaw/flawhud/wiki)
-* [File List](https://github.com/CriticalFlaw/flawhud/wiki/File-List)
 * [Next Update](https://github.com/CriticalFlaw/flawhud/wiki/Next-Update)
 
 ##### Customizations
@@ -9,3 +8,6 @@
 * [Font Style (Code Pro)](https://github.com/CriticalFlaw/flawhud/wiki/Font-Style)
 * [Streamer Mode](https://github.com/CriticalFlaw/flawhud/wiki/Streamer-Mode)
 * [Transparent Viewmodels](https://github.com/CriticalFlaw/flawhud/wiki/Transparent-Viewmodels)
+
+##### References 
+* [File List](https://github.com/JarateKing/TF2-Hud-Reference/blob/master/2-LISTS/Filelist.md)
