@@ -1,0 +1,1 @@
+Features available in the latest [CastingEssentials](https://github.com/PazerOP/CastingEssentials/releases) like the Team Scores and Medi Gun panels work with FlawHUD when enabled in console. For more information check the [CastingEssentials wiki](https://github.com/PazerOP/CastingEssentials/wiki).
