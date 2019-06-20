@@ -5,5 +5,4 @@
 - Fixed the tooltips on the item selection not displaying properly.
 - Fixed unused paint and style labels being visible on the map stamp preview panel.
 - Added the Coaching button to the main menu (Requested feature apparently)
-
-Streamer mode version can be downloaded here: https://github.com/CriticalFlaw/flawhud/tree/stream
+- Added Streamer Mode (Available for download here: https://github.com/CriticalFlaw/flawhud/tree/stream)
