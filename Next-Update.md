@@ -1,4 +1,4 @@
-**Version:** _Dude, I don't know_
+**Release Date:** _I don't know, dude_
 - Fixed the arena mode player count being obscured by the team status panel. (thanks Chintendo)
 - Fixed the class model disabling buttons on the class selection when rotated. (thanks Marvonon)
 - Fixed the tooltips on the item selection being cutoff by the page footer. (thanks FlaminSarge)
