@@ -1,8 +1,19 @@
-**Version:** _Dude, I don't know_
-- Fixed the arena mode player count being obscured by the team status panel. (thanks Chintendo)
-- Fixed the class model disabling buttons on the class selection when rotated. (thanks Marvonon)
-- Fixed the tooltips on the item selection being cutoff by the page footer. (thanks FlaminSarge)
-- Fixed the main menu notification panel being cutoff in 4:3 aspect ratios.
-- Fixed unused text being visible on the map stamp preview panel in the Mann Co. Store.
-- **Requested Feature**: Added the Coaching button to the main menu
-- **Requested Feature**: Added Streamer Mode (Download it here: https://github.com/CriticalFlaw/flawhud/tree/stream)
+Custom Heads-Up Display (HUD) for Team Fortress 2. [Click here for screenshots]().
+
+#### Installation
+Extract the zipped file contents into `Steam\steamapps\common\Team Fortress 2\tf\custom`
+
+#### Screenshots
+The screenshot album can be found on Imgur here: https://imgur.com/a/0whDjXr
+
+#### Credits
+* **HUD Development Help**: N0kk and Wiethoofd
+* **Playtesting**: Yotts, Cat, SleepingBear and Strife
+* **Main Menu Background**: sevin
+* **CastingEssentials Support**: pazer
+* **Competitive Closed Captions**: clovervidia
+
+#### Help/Support
+If you've found a bug, need help or have a suggestion, either...
+* [Open a support ticket on GitHub](https://github.com/CriticalFlaw/FlawHUD/issues/new)
+* [Post on the Steam Group Forums](https://steamcommunity.com/groups/FlawHUD/discussions)
