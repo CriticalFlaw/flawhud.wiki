@@ -1,6 +1,6 @@
 ##### FlawHUD wiki
 * [Home](https://github.com/CriticalFlaw/flawhud/wiki)
-* [Next Update](https://github.com/CriticalFlaw/flawhud/wiki)
+* [Next Update](https://github.com/CriticalFlaw/flawhud/wiki/Next-Update)
 * [File List](https://github.com/CriticalFlaw/flawhud/wiki/File-List)
 
 ##### Customizations
