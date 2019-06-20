@@ -1,7 +1,7 @@
 ##### FlawHUD wiki
 * [Home](https://github.com/CriticalFlaw/flawhud/wiki)
-* [Next Update](https://github.com/CriticalFlaw/flawhud/wiki/Next-Update)
 * [File List](https://github.com/CriticalFlaw/flawhud/wiki/File-List)
+* [Next Update](https://github.com/CriticalFlaw/flawhud/wiki/Next-Update)
 
 ##### Customizations
 * [CastingEssentials](https://github.com/CriticalFlaw/flawhud/wiki/CastingEssentials)
