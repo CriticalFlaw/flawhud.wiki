@@ -6,10 +6,10 @@ The screenshot album can be found on Imgur here: https://imgur.com/a/0whDjXr
 
 #### Credits
 * **HUD Development Help**: N0kk and Wiethoofd
-* **Playtesting**: Yotts, Cat, SleepingBear and Strife
+* **Playtesting**: Yotts, Cat, SleepingBear, Strife, Marvonon
 * **Main Menu Background**: sevin
-* **CastingEssentials Support**: pazer
-* **Competitive Closed Captions**: clovervidia
+* **CastingEssentials**: pazer
+* **Closed Captions**: clovervidia
 
 #### Help/Support
 If you've found a bug, need help or have a suggestion, either...
