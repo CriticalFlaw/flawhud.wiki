@@ -1,5 +1,3 @@
-Custom Heads-Up Display (HUD) for Team Fortress 2. [Click here for screenshots]().
-
 #### Installation
 Extract the zipped file contents into `Steam\steamapps\common\Team Fortress 2\tf\custom`
 
