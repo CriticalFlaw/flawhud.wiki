@@ -6,4 +6,4 @@ This modified version of FlawHUD hides server and player names, with the intenti
 
 * Download the streamer version of FlawHUD from this branch: https://github.com/CriticalFlaw/flawhud/tree/stream
 * It's recommended to use `hud_saytext_time 0` instead of hiding the in-game chat completely.
-* If you find something that isn't hidden by this hud, let me know in the discord or the issue tracker!
+* If you find sensitive information that should be hidden but isn't, let me know on the Discord or the [issue tracker](https://github.com/CriticalFlaw/flawhud/issues)!
