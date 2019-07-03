@@ -5,5 +5,6 @@
 - Added hotkeys for backing out of a page (Thank you to Rattlewrench for contributing this change)
 - Fixed the main menu notification panel being cutoff in 4:3 aspect ratios. (Thank you to Caboose)
 - Fixed unused text being visible on the map stamp preview panel in the Mann Co. Store.
+- Miscellaneous fixes and improvements 
 - **Requested Feature**: Added the Coaching button to the main menu
 - **Requested Feature**: Added Streamer Mode (Download it here: https://github.com/CriticalFlaw/flawhud/tree/stream)
