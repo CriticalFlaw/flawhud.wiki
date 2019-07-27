@@ -6,6 +6,6 @@
 - Fixed the main menu notification panel being cutoff in 4:3 aspect ratios. (Thank you to Caboose)
 - Fixed unused text being visible on the map stamp preview panel in the Mann Co. Store.
 - Miscellaneous fixes and improvements 
-- _Add a red background for low weapon ammo_
+- Updated the ammo counter display a red background when low, like the health
 - **Requested Feature**: Added the Coaching button to the main menu
 - **Requested Feature**: Added Streamer Mode (Download it here: https://github.com/CriticalFlaw/flawhud/tree/stream)
