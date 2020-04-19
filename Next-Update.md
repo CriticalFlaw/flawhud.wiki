@@ -1,14 +1,5 @@
 **Release Date:** _I don't know, dude_
-- Fixed the arena mode player count being obscured by the team status panel. (Thank you to Chintendo)
-- Fixed the class model disabling buttons on the class selection when rotated. (Thank you to Marvonon)
-- Fixed the main menu notification panel being cutoff in 4:3 aspect ratios. (Thank you to Caboose)
-- Fixed the tooltips on the item selection being cutoff by the page footer. (Thank you to FlaminSarge for contributing this fix)
-- Removed README redundancies and corrected spelling mistakes. (Thank you to Perkzitos for contributing this change)
-- Added keyboard hotkeys for navigating various pages. (Thank you to Rattlewrench for contributing this change)
-- Fixed unused text being visible on the map stamp preview panel in the Mann Co. Store.
-- Fixed the Build/Destroy PDA not displaying properly if a building is unavailable.
-- Updated the ammo counter to display a red background when quantity is low, just like the health.
-- Updated the Training Mode notification panels and Main Menu icons.
-- Miscellaneous fixes and improvements.
-- **Requested Feature**: Added the Coaching button to the main menu
-- **Requested Feature**: Added Streamer Mode (Download it here: https://github.com/CriticalFlaw/flawhud/tree/stream)
+- Updated the control point icons and payload tracker.
+- Fixed the spy sapper status not displaying when sapping a building.
+- Added a filter button to the in-game chat.
+- Backend changes to work with the FlawHUD Installer.
