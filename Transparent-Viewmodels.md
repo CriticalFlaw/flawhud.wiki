@@ -2,17 +2,12 @@
 
 1. Add the following to your graphics config, `autoexec.cfg` or otherwise.
 
-**mat_motion_blur_enabled 1**
-
-**mat_motion_blur_strength 0**
-
-**mat_disable_bloom 1**
-
-**mat_hdr_level 0**
-
-**mat_colcorrection_disableentities 1**
-
-**mat_colorcorrection 0**
+- **mat_motion_blur_enabled 1**
+- **mat_motion_blur_strength 0**
+- **mat_disable_bloom 1**
+- **mat_hdr_level 0**
+- **mat_colcorrection_disableentities 1**
+- **mat_colorcorrection 0**
 
 2. Open `flawhud/scripts/hudlayout.res` and enable the Transparent Viewmodels node by setting the visible & enabled values from 0 to 1
 
