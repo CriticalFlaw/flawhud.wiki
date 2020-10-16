@@ -1,2 +1,0 @@
-- Updated the payload tracker and Player Destruction panel.
-- Fixed the MvM Victory panel not displaying properly.
