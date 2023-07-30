@@ -12,3 +12,5 @@
 2. Open `flawhud/scripts/hudlayout.res` and enable the Transparent Viewmodels node by setting the visible & enabled values from 0 to 1
 
 ![img](https://i.imgur.com/X9GJdQe.png)
+
+To enable transparent viewmodels, you must first install the mastercomfig's Transparent Viewmodels addon or update your graphics configs to work with this feature. Then open `flawhud\scripts\hudlayout.res` and under **TransparentViewmodels** change the values of **visible** and **enabled** from 0 to 1. For more information, read the the TeamFortress.TV [thread][tftv-link].
