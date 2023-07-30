@@ -1,3 +1,9 @@
-Custom Crosshairs are disabled by default, to enable them open `flawhud\scripts\hudlayout.res` and under the **CustomCrosshair** node change the values to the right of **visible** and **enabled** from 0 to 1. 
+To enable custom crosshairs, open `flawhud\scripts\hudlayout.res` and under `CustomCrosshair` change the value of `visible` from 0 to 1.
 
-The default crosshair is a thin circle, to change the style, in the same node change the letter to the right of labelText to the corresponding crosshair letter found in the TF2Crosshairs.png image file (located in the scripts folder).
+To change the crosshair style, under `CustomCrosshair` change the value of `labelText` to the corresponding letter below.
+
+To change the color of crosshair or hitmarker, open `flawhud\resource\scheme\clientscheme_colors.res` and change the values of `Crosshair` or `CrosshairDamage` accordingly.
+
+To disable the hitmarker, open `flawhud\scripts\hudanimations_manifest.txt` and comment out the line containing `scripts/hudanimations_hitmarker.txt`.
+
+![banner](https://raw.githubusercontent.com/Hypnootize/TF2-Hud-Crosshairs/master/crosshairs/TF2Crosshairs.png)
