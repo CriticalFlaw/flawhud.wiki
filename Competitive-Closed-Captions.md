@@ -1,0 +1,1 @@
+Currently, there are only two supported languages for closed captions. These are English and Brazilian Portuguese. To enable competitive captions for other languages, type either `cc_lang english` or `cc_lang brazilian` in the developer console.
