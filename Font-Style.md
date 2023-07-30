@@ -1,1 +1,1 @@
-To enable the Code Pro fonts, open `flawhud/resource/clientscheme.res` and remove the **_tf** suffix as instructed in the file.
+To enable the Code Pro fonts, open `flawhud\resource\clientscheme.res` in a text editor and add **_pro** as instructed in the file.
