@@ -8,3 +8,6 @@ To enable medigun progress bars in spectator mode, input `ce_mediguninfo_separat
 
 #### Team Score Panel
 To enable team score panel in spectator mode, input `ce_teamscores_enabled 1` into console. Team names can be overwritten with `ce_teamnames_blu/red` in console
+
+
+[CastingEssentials][ce-release] features including; score panels, animated health bars and weapon icons will work with FlawHUD when enabled in the console. For additional information, refer to the HUD Mods section of the [CastingEssentials Wiki][ce-wiki].
