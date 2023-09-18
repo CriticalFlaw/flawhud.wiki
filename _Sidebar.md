@@ -2,6 +2,10 @@
 
 ##### Customizations
 * [CastingEssentials](https://github.com/CriticalFlaw/flawhud/wiki/CastingEssentials)
+* [Closed Captions](https://github.com/CriticalFlaw/flawhud/wiki/Competitive-Closed-Captions)
 * [Custom Crosshairs](https://github.com/CriticalFlaw/flawhud/wiki/Custom-Crosshairs)
+* [Favorite Server](https://github.com/CriticalFlaw/flawhud/wiki/Favorite-Server)
 * [Font Style (Code Pro)](https://github.com/CriticalFlaw/flawhud/wiki/Font-Style)
+* [Streamer Mode](https://github.com/CriticalFlaw/flawhud/wiki/Streamer-Mode)
 * [Transparent Viewmodels](https://github.com/CriticalFlaw/flawhud/wiki/Transparent-Viewmodels)
+* [Tf2 HUD Editor](https://criticalflaw.ca/TF2HUD.Editor/)
