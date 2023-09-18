@@ -1,5 +1,3 @@
-Custom HUD for Team Fortress 2, focusing on minimalistic design and dark themed colors.
-
 #### Installation
 1. Download the latest version of flawhud from [GitHub][download-link], [mastercomfig][mastercomfig-link] or [tf2huds.dev][tf2huds-link].
 2. Extract the downloaded file contents into your `steamapps\common\Team Fortress 2\tf\custom` directory.
