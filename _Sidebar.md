@@ -1,4 +1,4 @@
-![123499065-fba2e480-d601-11eb-96e4-e0879c7b2fbd](https://github.com/CriticalFlaw/flawhud/assets/6818236/a50b5ce1-249d-4ff4-9212-40b354bb11dd)
+![banner](https://github.com/CriticalFlaw/flawhud/assets/6818236/a50b5ce1-249d-4ff4-9212-40b354bb11dd)
 
 ##### Customizations
 * [CastingEssentials](https://github.com/CriticalFlaw/flawhud/wiki/CastingEssentials)
