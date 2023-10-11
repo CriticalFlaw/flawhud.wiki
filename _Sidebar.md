@@ -1,6 +1,6 @@
 ![banner](https://github.com/CriticalFlaw/flawhud/assets/6818236/a50b5ce1-249d-4ff4-9212-40b354bb11dd)
 
-##### Customizations
+#### Customizations
 * [CastingEssentials](https://github.com/CriticalFlaw/flawhud/wiki/CastingEssentials)
 * [Closed Captions](https://github.com/CriticalFlaw/flawhud/wiki/Competitive-Closed-Captions)
 * [Custom Crosshairs](https://github.com/CriticalFlaw/flawhud/wiki/Custom-Crosshairs)
