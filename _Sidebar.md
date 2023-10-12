@@ -1,7 +1,11 @@
 ![banner](https://github.com/CriticalFlaw/flawhud/assets/6818236/a50b5ce1-249d-4ff4-9212-40b354bb11dd)
 
+### Links :link:
 * [Home](https://github.com/CriticalFlaw/flawhud/wiki)
 * [Credits](https://github.com/CriticalFlaw/flawhud/wiki/Credits)
+* [Issue Tracker](https://github.com/CriticalFlaw/flawhud/issues)
+* [Discord](https://discord.gg/hTdtK9vBhE)
+* [Screenshots](https://imgur.com/a/0whDjXr)
 
 ### Customizations :wrench:
 * [CastingEssentials](https://github.com/CriticalFlaw/flawhud/wiki/CastingEssentials)
