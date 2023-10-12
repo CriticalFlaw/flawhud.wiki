@@ -1,21 +1,22 @@
-Custom HUD for Team Fortress 2, focusing on minimalistic design and dark themed colors.
+### Welcome
 
-This wiki is intended for flawhud-related customizations only.
+This wiki is intended to be a reference for flawhud-related customizations.
+
+If you need help, found a bug or have a suggestion; please open a ticket on the [GitHub Issue Tracker][issues-link] or join the [Discord server][discord-link].
+
+***
 
 ### Installation
-1. Download the latest version of flawhud from [GitHub][download-link], [mastercomfig][mastercomfig-link] or [tf2huds.dev][tf2huds-link].
+
+To install flawhud...
+1. Download the latest version of flawhud from [GitHub][download-link], [mastercomfig][comfig-link] or [tf2huds.dev][tf2huds-link].
 2. Extract the downloaded file contents into your `steamapps\common\Team Fortress 2\tf\custom` directory.
 
-### Support
-If you need help, found a bug or have a suggestion; [open a support ticket on GitHub][issues-link] or [join the Discord server][discord-link].
-
-For help with HUD editing please refer to the huds.TF Discord or JarateKing's [TF2-Hud-Reference](https://github.com/JarateKing/TF2-Hud-Reference).
+![image](https://github.com/CriticalFlaw/flawhud/assets/6818236/72060cda-fd57-4a37-8ee7-c5ea1725947f)
 
 <!-- LINKS -->
-[download-link]: https://github.com/CriticalFlaw/flawhud/releases/latest
-[mastercomfig-link]: https://mastercomfig.com/huds/page/flawhud/
-[tf2huds-link]: https://tf2huds.dev/hud/FlawHUD
-[wiki-link]: https://github.com/CriticalFlaw/flawhud/wiki
-[editor-link]: https://github.com/CriticalFlaw/TF2HUD.Editor/releases/latest
 [issues-link]: https://github.com/CriticalFlaw/flawhud/issues
 [discord-link]: https://discord.gg/hTdtK9vBhE
+[download-link]: https://github.com/CriticalFlaw/flawhud/releases/latest
+[comfig-link]: https://mastercomfig.com/huds/page/flawhud/
+[tf2huds-link]: https://tf2huds.dev/hud/FlawHUD
