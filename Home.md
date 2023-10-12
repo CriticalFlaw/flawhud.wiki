@@ -1,5 +1,6 @@
-This wiki is intended for flawhud-related customizations only. For help with HUD editing please refer to the huds.TF Discord or JarateKing's [TF2-Hud-Reference
-](https://github.com/JarateKing/TF2-Hud-Reference).
+Custom HUD for Team Fortress 2, focusing on minimalistic design and dark themed colors.
+
+This wiki is intended for flawhud-related customizations only.
 
 ### Installation
 1. Download the latest version of flawhud from [GitHub][download-link], [mastercomfig][mastercomfig-link] or [tf2huds.dev][tf2huds-link].
@@ -7,6 +8,8 @@ This wiki is intended for flawhud-related customizations only. For help with HUD
 
 ### Support
 If you need help, found a bug or have a suggestion; [open a support ticket on GitHub][issues-link] or [join the Discord server][discord-link].
+
+For help with HUD editing please refer to the huds.TF Discord or JarateKing's [TF2-Hud-Reference](https://github.com/JarateKing/TF2-Hud-Reference).
 
 <!-- LINKS -->
 [download-link]: https://github.com/CriticalFlaw/flawhud/releases/latest
