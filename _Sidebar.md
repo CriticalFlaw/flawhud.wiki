@@ -14,5 +14,6 @@
 * [Custom Crosshairs](https://github.com/CriticalFlaw/flawhud/wiki/Custom-Crosshairs)
 * [Favorite Server](https://github.com/CriticalFlaw/flawhud/wiki/Favorite-Server)
 * [Font Style (Code Pro)](https://github.com/CriticalFlaw/flawhud/wiki/Font-Style)
+* [Speedometer](https://github.com/CriticalFlaw/flawhud/wiki/Speedometer)
 * [Streamer Mode](https://github.com/CriticalFlaw/flawhud/wiki/Streamer-Mode)
 * [Transparent Viewmodels](https://github.com/CriticalFlaw/flawhud/wiki/Transparent-Viewmodels)
