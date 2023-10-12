@@ -17,3 +17,4 @@
 * [Speedometer](https://github.com/CriticalFlaw/flawhud/wiki/Speedometer)
 * [Streamer Mode](https://github.com/CriticalFlaw/flawhud/wiki/Streamer-Mode)
 * [Transparent Viewmodels](https://github.com/CriticalFlaw/flawhud/wiki/Transparent-Viewmodels)
+* [Miscellaneous](https://github.com/CriticalFlaw/flawhud/wiki/Miscellaneous)
