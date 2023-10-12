@@ -6,6 +6,7 @@
 * [Issue Tracker](https://github.com/CriticalFlaw/flawhud/issues)
 * [Discord](https://discord.gg/hTdtK9vBhE)
 * [Screenshots](https://imgur.com/a/0whDjXr)
+* [TF2 HUD Editor](https://criticalflaw.ca/TF2HUD.Editor)
 
 ### Customizations :wrench:
 * [CastingEssentials](https://github.com/CriticalFlaw/flawhud/wiki/CastingEssentials)
@@ -15,4 +16,3 @@
 * [Font Style (Code Pro)](https://github.com/CriticalFlaw/flawhud/wiki/Font-Style)
 * [Streamer Mode](https://github.com/CriticalFlaw/flawhud/wiki/Streamer-Mode)
 * [Transparent Viewmodels](https://github.com/CriticalFlaw/flawhud/wiki/Transparent-Viewmodels)
-* [Tf2 HUD Editor](https://criticalflaw.ca/TF2HUD.Editor/)
