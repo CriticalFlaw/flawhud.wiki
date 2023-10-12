@@ -1,16 +1,17 @@
-**Disclaimer**: Due to users experiencing issues relating to their own graphics settings, the config necessary to use Transparent Viewmodels in-game will not be included. The material files and entry in hudslayout.res (disabled by default) are included, so you're responsible for acquiring and modifying your config accordingly. For more information, visit the TeamFortress.TV [thread](http://www.teamfortress.tv/21928/transparent-viewmodels-in-any-hud).
+**Disclaimer**: Due to users experiencing issues relating to their own graphics settings, the config required to use Transparent Viewmodels in-game will not be included. The material files and entry in hudslayout.res are included but disabled by default.
 
-1. Add the following to your graphics config, `autoexec.cfg` or otherwise.
+1. If you're using [mastercomfig](https://mastercomfig.com/app), you can download the _Transparent Viewmodels_ add-on and place it into your `tf/custom` directory. Skip to Step 3.
+2. If you're NOT using masterconfig, add the following cvars to your `autoexec.cfg`.
 
-- **mat_motion_blur_enabled 1**
-- **mat_motion_blur_strength 0**
-- **mat_disable_bloom 1**
-- **mat_hdr_level 0**
-- **mat_colcorrection_disableentities 1**
-- **mat_colorcorrection 0**
+```
+mat_motion_blur_enabled 1
+mat_motion_blur_strength 0
+mat_disable_bloom 1
+mat_hdr_level 0
+mat_colcorrection_disableentities 1
+mat_colorcorrection 0
+```
 
-2. Open `flawhud/scripts/hudlayout.res` and enable the Transparent Viewmodels node by setting the visible & enabled values from 0 to 1
+3. Open `flawhud/scripts/hudlayout.res` and enable Transparent Viewmodels by setting the `visible` and `enabled` values from 0 to 1. See screenshot for reference.
 
 ![img](https://i.imgur.com/X9GJdQe.png)
-
-To enable transparent viewmodels, you must first install the mastercomfig's Transparent Viewmodels addon or update your graphics configs to work with this feature. Then open `flawhud\scripts\hudlayout.res` and under **TransparentViewmodels** change the values of **visible** and **enabled** from 0 to 1. For more information, read the the TeamFortress.TV [thread][tftv-link].
