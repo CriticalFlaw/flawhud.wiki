@@ -1,5 +1,8 @@
 ![banner](https://github.com/CriticalFlaw/flawhud/assets/6818236/a50b5ce1-249d-4ff4-9212-40b354bb11dd)
 
+* [Home](https://github.com/CriticalFlaw/flawhud/wiki)
+* [Credits](https://github.com/CriticalFlaw/flawhud/wiki/Credits)
+
 ### Customizations :wrench:
 * [CastingEssentials](https://github.com/CriticalFlaw/flawhud/wiki/CastingEssentials)
 * [Closed Captions](https://github.com/CriticalFlaw/flawhud/wiki/Competitive-Closed-Captions)
