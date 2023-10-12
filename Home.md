@@ -1,26 +1,12 @@
-FlawHUD Wiki
+This wiki is intended for flawhud-related customizations only. For help with HUD editing please refer to the huds.TF Discord or JarateKing's [TF2-Hud-Reference
+](https://github.com/JarateKing/TF2-Hud-Reference).
 
-#### Installation
+### Installation
 1. Download the latest version of flawhud from [GitHub][download-link], [mastercomfig][mastercomfig-link] or [tf2huds.dev][tf2huds-link].
 2. Extract the downloaded file contents into your `steamapps\common\Team Fortress 2\tf\custom` directory.
 
-#### Support
+### Support
 If you need help, found a bug or have a suggestion; [open a support ticket on GitHub][issues-link] or [join the Discord server][discord-link].
-
-#### Acknowledgements
-* N0kk and Wiethoofd - HUD Development Help
-* Yotts, Cat, SleepingBear and Strife - Playtesting
-* sevin - Main Menu Backgrounds
-* Hypnootize - Crosshairs and Icons
-* pazer and dalegaard - CastingEssentials Support
-* clovervidia - Competitive Closed Captions
-* uberchain - Soldier Tribute Image
-* Metisz - Updated Team Fortress Logo
-
-#### Localization
-* Tiagoquix - Brazilian Portuguese
-* DimitriDR - French
-* Surrealtastic- Italian
 
 <!-- LINKS -->
 [download-link]: https://github.com/CriticalFlaw/flawhud/releases/latest
