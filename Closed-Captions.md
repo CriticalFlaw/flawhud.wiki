@@ -1,3 +1,5 @@
+### This feature is no longer supported and is only documented here for informational reasons.
+
 To enable closed captions, open the console and enter `closedcaptions 1`.
 
 To change the language for the closed caption, enter one of the below cvars into the console:
