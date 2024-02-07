@@ -10,7 +10,6 @@
 
 ### Customizations :wrench:
 * [CastingEssentials](https://github.com/CriticalFlaw/flawhud/wiki/CastingEssentials)
-* [Closed Captions](https://github.com/CriticalFlaw/flawhud/wiki/Closed-Captions)
 * [Custom Crosshairs](https://github.com/CriticalFlaw/flawhud/wiki/Custom-Crosshairs)
 * [Favorite Server](https://github.com/CriticalFlaw/flawhud/wiki/Favorite-Server)
 * [Code Pro Fonts](https://github.com/CriticalFlaw/flawhud/wiki/Code-Pro-Fonts)
