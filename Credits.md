@@ -1,16 +1,22 @@
 ### Acknowledgements
-* [**CastingEssentials Support**][casting-link] - pazer and dalegaard
-* [**Competitive Closed Captions**][captions-link] - clovervidia
-* [**HUD Crosshairs and Icons**][crosshairs-link] - Hypnootize
-* **Main Menu Backgrounds** - sevin
-* **Soldier Tribute Image** - uberchain
-* **Updated Team Fortress Logo** - Metisz
-* Customizations Menu - Hypnootize
+* clovervidia - **[Competitive Closed Captions][captions-link]**
+* Hypnootize - **[HUD Crosshairs, Icons][crosshairs-link] and Customization Menu**
+* sevin - **Main Menu Backgrounds**
+* uberchain - **Soldier Tribute Image**
+* Metisz - **Updated Team Fortress Logo**
+* pazer and dalegaard, dr. underscore - **[CastingEssentials Support][casting-link]**
 
 ### Localization
-* **Brazilian Portuguese** - Tiagoquix
-* **French** - DimitriDR
-* **Italian** - Surrealtastic
+* Tiagoquix - **Brazilian Portuguese**
+* Platina6978 - **Dutch**
+* Eerorri - **Finnish**
+* DimitriDR - **French**
+* maletic - **German**
+* maggotstf2 - **Hungarian**
+* kamild1996 - **Polish**
+* skaiTF - **Portuguese**
+* Meladoo - **Russian**
+* user10124-RS - **Schinese**
 
 <!-- LINKS -->
 [captions-link]: https://steamcommunity.com/sharedfiles/filedetails/?id=167785751
