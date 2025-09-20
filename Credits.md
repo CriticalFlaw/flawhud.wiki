@@ -5,6 +5,7 @@
 * **Main Menu Backgrounds** - sevin
 * **Soldier Tribute Image** - uberchain
 * **Updated Team Fortress Logo** - Metisz
+* Customizations Menu - Hypnootize
 
 ### Localization
 * **Brazilian Portuguese** - Tiagoquix
