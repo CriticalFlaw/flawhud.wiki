@@ -2,11 +2,10 @@
 
 ### Links :link:
 * [Home](https://github.com/CriticalFlaw/flawhud/wiki)
+* [Screenshots](https://github.com/CriticalFlaw/flawhud/wiki/Screenshots)
 * [Credits](https://github.com/CriticalFlaw/flawhud/wiki/Credits)
 * [Issue Tracker](https://github.com/CriticalFlaw/flawhud/issues)
 * [Discord](https://discord.gg/hTdtK9vBhE)
-* [Screenshots](https://imgur.com/a/0whDjXr)
-* [TF2 HUD Editor](https://criticalflaw.ca/TF2HUD.Editor)
 
 ### Customizations :wrench:
 * [CastingEssentials](https://github.com/CriticalFlaw/flawhud/wiki/CastingEssentials)
