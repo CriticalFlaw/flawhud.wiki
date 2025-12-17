@@ -1,4 +1,8 @@
-### Acknowledgements
+<a href="https://github.com/criticalflaw/flawhud/graphs/contributors">
+<img src="https://contrib.rocks/image?repo=criticalflaw/flawhud" />
+</a>
+
+### Special Thanks
 * clovervidia - **[Competitive Closed Captions][captions-link]**
 * Hypnootize - **[HUD Crosshairs, Icons][crosshairs-link] and Customization Menu**
 * sevin - **Main Menu Backgrounds**
